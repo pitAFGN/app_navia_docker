@@ -139,9 +139,6 @@ Permite que la información no se pierda al reiniciar los contenedores
 <-- URL notion -->
 https://educated-show-144.notion.site/Laboratorio-practica-final-Contenerizar-una-aplicaci-n-end-to-end-con-Docker-y-Docker-Compose-32c4671e02a180559167e815aa1ea31c
 
-<-- video sustentacion proyecto -->
-https://youtu.be/YFikE_vO9hk
-
 
 
 
